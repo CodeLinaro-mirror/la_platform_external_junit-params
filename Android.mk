@@ -24,7 +24,7 @@ LOCAL_MODULE := junit-params-host
 LOCAL_NO_STANDARD_LIBRARIES := true
 LOCAL_MODULE_TAGS := optional
 LOCAL_STATIC_JAVA_LIBRARIES := \
-	junit
+	junit-host
 include $(BUILD_HOST_JAVA_LIBRARY)
 
 # build for the host dalvik
@@ -36,7 +36,7 @@ LOCAL_NO_STANDARD_LIBRARIES := true
 LOCAL_MODULE_TAGS := optional
 LOCAL_JAVA_LIBRARIES := core-oj-hostdex core-libart-hostdex
 LOCAL_STATIC_JAVA_LIBRARIES := \
-	junit4-target-hostdex
+	junit-hostdex
 include $(BUILD_HOST_DALVIK_STATIC_JAVA_LIBRARY)
 
 #-------------------------------
@@ -50,7 +50,7 @@ LOCAL_NO_STANDARD_LIBRARIES := true
 LOCAL_MODULE_TAGS := optional
 LOCAL_JAVA_LIBRARIES := core-oj core-libart
 LOCAL_STATIC_JAVA_LIBRARIES := \
-	junit4-target
+	junit
 include $(BUILD_STATIC_JAVA_LIBRARY)
 
 #-------------------------------
@@ -68,7 +68,7 @@ LOCAL_JAVA_RESOURCE_DIRS := src/test/resources
 LOCAL_MODULE := junit-params-test
 LOCAL_NO_STANDARD_LIBRARIES := true
 LOCAL_MODULE_TAGS := optional
-LOCAL_JAVA_LIBRARIES := core-oj core-libart junit-targetdex
+LOCAL_JAVA_LIBRARIES := core-oj core-libart junit
 LOCAL_STATIC_JAVA_LIBRARIES := \
 	junit-params \
 	junit-params-assertj-core
